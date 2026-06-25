@@ -11,14 +11,14 @@ build: [
   ["dune" "build" "-p" name "-j" jobs]
 ]
 depends: [
-  "ocaml" {>= "5.1.0"}
+  "ocaml" {>= "5.5.0"}
   "base"
   "basement"
   "ppx_jane"
-  "angstrom"    {>= "0.15.0"}
+  "angstrom" {>= "0.16.1"}
   "bigstringaf"
   "dune"        {>= "3.17.0"}
-  "faraday"     {>= "0.8.1"}
+  "faraday" {>= "0.8.2"}
 ]
 available: arch != "x86_32"
 synopsis: "A library for parsing, manipulating, and serializing data structured as JSON"
