@@ -12,12 +12,12 @@ build: [
 ]
 depends: [
   "ocaml" {>= "5.5.0"}
-  "base"
-  "basement"
-  "ppx_jane"
+  "base" {>= "v0.18~" & < "v0.19~"}
+  "basement" {>= "v0.18~" & < "v0.19~"}
+  "ppx_jane" {>= "v0.18~" & < "v0.19~"}
   "angstrom" {>= "0.16.1"}
   "bigstringaf"
-  "dune"        {>= "3.17.0"}
+  "dune" {>= "3.17.0"}
   "faraday" {>= "0.8.2"}
 ]
 available: arch != "x86_32"
